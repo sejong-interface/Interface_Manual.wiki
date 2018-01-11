@@ -2,7 +2,7 @@
 
 Git은 리눅스 제작자인 리누스 토발즈가 만든 분산형 버전 관리 프로그램 입니다.
 
-![](design/images/git.png)
+![ScreenShot](design/images/git.png)
 
 Download link is [here](https://git-scm.com/downloads).
 
@@ -62,7 +62,7 @@ Remote 부분으로 들어간다음 +계정추가 버튼을 누릅니다.
 
 * 초대받은 프로젝트의 주소로 접속합니다. 
 
-![ScreenShot](design/images/clone2.PNG]
+![ScreenShot](design/images/clone2.PNG)
 
  * 좌측 초록색 버튼인 **Clone or download** 를 눌러 **https:~** 로 시작하는 주소를 복사합니다.
 
