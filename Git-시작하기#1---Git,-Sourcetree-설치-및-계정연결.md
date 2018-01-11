@@ -15,7 +15,7 @@ Download link is [here](https://git-scm.com/downloads).
 
 원래라면 아래와 같은 Git Bash에 코드를 입력해 관리해야하지만 소스트리를 이용하면 사용하기 쉬운 인터페이스를 제공합니다.
 
-![ScreenShot](design/images/gitbash.png)
+![ScreenShot](design/images/gitbash.PNG)
 >Git Bash
 
 ![ScreenShot](design/images/tree.PNG)
