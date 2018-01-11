@@ -31,7 +31,7 @@ Download link is [here](https://www.sourcetreeapp.com/).
 
 Site link is [here](https://github.com/)
 
-우선 git -> sourcetree 순서로 프로그램을 설치 합시다
+* **우선 git -> sourcetree 순서로 프로그램을 설치 합시다**
 
 ## 1. 깃허브 프로젝트 참여하기
 
