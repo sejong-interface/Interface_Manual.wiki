@@ -3,6 +3,8 @@
 Git은 리눅스 제작자인 리누스 토발즈가 만든 분산형 버전 관리 프로그램 입니다.
 
 ![ScreenShot](design/images/git.png)
+![](design/images/git.png)
+[[git.png]]
 
 Download link is [here](https://git-scm.com/downloads).
 
