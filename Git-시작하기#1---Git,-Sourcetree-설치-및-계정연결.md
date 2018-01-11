@@ -31,6 +31,8 @@ Download link is [here](https://www.sourcetreeapp.com/).
 
 Site link is [here](https://github.com/)
 
+우선 git -> sourcetree 순서로 프로그램을 설치 합시다
+
 ## 1. 깃허브 프로젝트 참여하기
 
 * 프로젝트를 생성한 관리자가 팀원들을 초대하면 처음 가입할때 기입한 메일로 초대메일이 전송됩니다.
