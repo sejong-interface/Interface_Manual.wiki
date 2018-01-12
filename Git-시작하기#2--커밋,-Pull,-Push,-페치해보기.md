@@ -37,4 +37,19 @@
 
 ![ScreenShot](design/images/pushmsg.PNG)
 
-## Pull 해보기
+## Push 해보기
+
+>이것도 일단 한번 해보자  
+> 위에서처럼 팀원이 repository에 push를 했는데 변경된 소스를 내 저장소에서도 저장을 하고싶은데 어떻게 해야하지..?
+
+* 우선 페치버튼을 누른다음 나오는 메세지 창에서 확인버튼을 누른다.
+
+![ScreenShot](design/images/patch.PNG)
+
+* 만약 repository에  변경사항이 있다면 Pull에 숫자가 떠있을것이다. 그러면 Pull을 눌러 변경된 소스코드를 적용시켜주면 된다!
+
+![ScreenShot](design/images/pull.PNG)
+
+* 협업을 할때 소스를 작성하기 전에 페치를 해 변경사항이 있는지 확인해보고 하는것이 좋다.(~~개인적인 의견~~)  
+
+![ScreenShot](design/images/bob.jpg)
