@@ -1,6 +1,6 @@
 # **Git**
 
-![ScreenShot](design/images/git.PNG)
+![ScreenShot](design/images/git_flow.PNG)
 
 > cede repository (코드 저장소)
 
@@ -36,3 +36,5 @@
 * 그다음으로 Push를 누르고 아래와 같은 메세지에서 다시한번 Push를 누르면 깃허브의 repository(저장소)에 소스가 올라가게 된다.
 
 ![ScreenShot](design/images/pushmsg.PNG)
+
+## Pull 해보기
