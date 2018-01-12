@@ -24,7 +24,7 @@ Download link is [here](http://brackets.io/)
 ## Brackets에서 파일 불러오기 및 실시간 미리보기 사용
 
 1. 파일 - 폴더열기를 통해 .html파일이 저장된 위치를 열어줍니다.  
-![ScreenShot](design/images/load.PNG)  
+![ScreenShot](design/images/load.PNG)
 ![ScreenShot](design/images/load1.PNG)
 
 2. 아래 그림과 같이 좌측에 폴더안에 들어있는 파일들이 보이면 됩니다.  
