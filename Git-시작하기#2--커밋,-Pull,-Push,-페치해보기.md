@@ -18,7 +18,7 @@
 
 ![ScreenShot](design/images/menu.PNG)  
 
->우선 옆에 메뉴를 보면 크게 파일 상태와 브랜치로 이루어져 있다. 작업공간은 전편(git~dfdfdf)에서 Clone 할때 지정한 소스가 저장된 경로이다.
+>우선 옆에 메뉴를 보면 크게 파일 상태와 브랜치로 이루어져 있다. 작업공간은 전편[Git 시작하기#1 Git, Sourcetree 설치 및 계정연결](https://github.com/sejong-interface/interface_manual/wiki/Git-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0%231---Git,-Sourcetree-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B3%84%EC%A0%95%EC%97%B0%EA%B2%B0)에서 Clone 할때 지정한 소스가 저장된 경로이다.
 
 #### 그렇다면 작업공간에서는 무엇을 할수 있을까?
 
