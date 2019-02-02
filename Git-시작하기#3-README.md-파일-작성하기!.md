@@ -90,8 +90,3 @@ https://help.github.com/categories/writing-on-github/
 ## 기타 다른 기능
 >이모티콘을 출력하는 Emoji, URL링크, 이미지 등은 아래의 github 공식 사이트에서 확인할수 있습니다
 >https://help.github.com/categories/writing-on-github/
-***
-
-***
-
-***
