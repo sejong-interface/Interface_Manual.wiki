@@ -9,13 +9,13 @@
 ![ScreenShot](design/images/onthehub.PNG)  
 1.  [OnTheHub Windows 10 Edu](https://onthehub.com/download/free-software/windows-10-education-for-students/) 사이트에 접속합니다.
 
-![ScreenShot](design/images/findsc.jpg)  
+![ScreenShot](design/images/findsc.PNG)  
 2. 나라(Country)은 Korea, (South) Republic Of 학교(School)은 Sejong University 학과(Department)는 Sejong University룰 선택합니다
 
-![ScreenShot](design/images/sjonthe.jpg)
+![ScreenShot](design/images/sjonthe.PNG)
 3. 그다음 아래의 Windows 10(FREE)를 선택합니다
 
-![ScreenShot](design/images/sjonthe.jpg)  
+![ScreenShot](design/images/sjonthe.PNG)  
 4. 그러면 아래와 같은 세종대학교 창이 뜨고 우선 학교 이메일로 로그인을 합니다.
 >9.55 달러로 뜨는 이유는 교수/직원 가격이기 때문에 상관없습니다.
 
