@@ -1,4 +1,4 @@
-* [Installation](./Installation)
+* [Home](./Home)
 * [Roadmap](./Roadmap)
 * [Git](./Usage)
   * [Command line modifiers](./Usage%3A-Command-line-modifiers)
