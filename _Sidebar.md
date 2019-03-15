@@ -1,7 +1,6 @@
 * [Home](./Home)
-* [Roadmap](./Roadmap)
 * [Git](./Usage)
-  * [Command line modifiers](./Usage%3A-Command-line-modifiers)
+  * [Git, Sourcetree 설치 및 계정연결](./Git 시작하기#1 Git, Sourcetree 설치 및 계정연결)
   * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
   * [Tutorial mode](./Usage%3A-Tutorial-mode)
 * [Program](./Examples)
