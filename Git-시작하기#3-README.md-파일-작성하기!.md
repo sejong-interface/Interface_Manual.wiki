@@ -1,8 +1,11 @@
-# SimpleChatServer
-## 1.Installation
-> * Visual Studio 2017(VC141)
-> * MySql Connector/ODBC 5.3
-> * 
+# README.md
+SimpleChatServer
+## 마크다운 언어 문법
+README.md파일의 확장자를 보면 md 즉 markdown으로 된 파일임을 알수 있습니다. 그렇다면 markdown 문서를 작성하려면 어떻게 해야할까요?
+>깃허브의 README.md는 markdown 및 HTML을 지원합니다!  
+>작성할때 한글과 같이 아래 마크다운 문법을 지키면서 작성하시면 됩니다~
+## 0.다음줄로 넘기기
+> 마크다운은 다음줄로 넘기려면 문장의 끝에 스페이스바를 두번누르던지 엔터를 두번눌러야지 다음줄로 넘어갑니다.
 ## 1.글자 크기
 >글자크기는 # 을 이용하여 정
 ***
