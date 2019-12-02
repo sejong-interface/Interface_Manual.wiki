@@ -60,9 +60,6 @@ int main(void)
 * >이것은 인용이다  
 
   >\>이것은 인용이다
-***
-
-***
 
 ## 7.URL 링크
 * >url이 들어나는 링크 방법  
@@ -73,3 +70,7 @@ https://help.github.com/categories/writing-on-github/
 ## 기타 다른 기능
 >이모티콘을 출력하는 Emoji, URL링크, 이미지 등은 아래의 github 공식 사이트에서 확인할수 있습니다
 >https://help.github.com/categories/writing-on-github/
+
+
+## 8.출처
+<https://github.com/sejong-interface/Interface_Manual/wiki/Git-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0%233-README.md-%ED%8C%8C%EC%9D%BC-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0%21/_edit>
