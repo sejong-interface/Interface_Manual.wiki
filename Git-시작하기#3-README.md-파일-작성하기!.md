@@ -1,7 +1,7 @@
 ## 1.식판, 손, 숫가락, 젓가락 모델
 
 경로: military_yolact/yolact_plate/yolact_pngFile_plate.py
-
+ㄹ
 기능 및 변경사항: 식판, 손, 숫가락, 젓가락만을 분할(segmentation)
 
 ## 2. 음식 모델(식판, 손, 숫가락, 젓가락 제외)
