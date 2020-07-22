@@ -164,9 +164,9 @@ int main(void)
   >\>이것은 인용이다
 
 ## 7.URL 링크
-* >url이 들어나는 링크 방법  
+* >url이 드러나는 링크 방법  
 https://help.github.com/categories/writing-on-github/
-* >url이 들어나지 않게 링크 하는 방법  
+* >url이 드러나지 않게 링크 하는 방법  
 [바로가기](https://help.github.com/categories/writing-on-github/)  
 \[바로가기](https://help.github.com/categories/writing-on-github/)
 ## 기타 다른 기능
